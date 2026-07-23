@@ -1,0 +1,17 @@
+.App {
+  text-align: center;
+  margin-top: 40px;
+}
+
+form {
+  margin-bottom: 30px;
+}
+
+input {
+  margin: 5px;
+  padding: 8px;
+}
+
+img {
+  width: 300px;
+}
